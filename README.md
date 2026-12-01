@@ -3,7 +3,7 @@ Everything about M365 SharePoint.
 
 [SHAREPOINT.md template](https://github.com/gowebUSA/SharePoint/blob/main/SharePoint%20md%20template.md)
   <details>
-    <summary>Click to expand</summary>
+    <summary>more info</summary>
   
     ### Four steps to put it to work in your site
       Open the template in any Markdown editor. VS Code, Obsidian, Notepad, anything. Save it as SHAREPOINT.md.
